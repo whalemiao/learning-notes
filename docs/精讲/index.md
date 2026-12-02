@@ -32,12 +32,12 @@
 
 | 课 | 主题 | 对应原文 |
 |---|---|---|
-| [01](01-变量与类型.md) | 变量、类型、`print` / `input` / `type` / `int` | [Day02](https://github.com/jackfrued/Python-100-Days/blob/master/Day01-20/02.第一个Python程序.md) · [Day03](https://github.com/jackfrued/Python-100-Days/blob/master/Day01-20/03.Python语言中的变量.md) · [Day04](https://github.com/jackfrued/Python-100-Days/blob/master/Day01-20/04.Python语言中的运算符.md) |
-| 02 | 分支 `if` | Day05 |
-| 03 | 循环 `for` / `while` | Day06 |
-| [04](04-列表.md) ✅ | 列表 | Day08 |
-| [05](05-字符串.md) ✅ | 字符串 | Day11 |
-| [06](06-字典.md) ✅ | 字典 | Day13 |
-| [07](07-函数.md) ✅ | 函数 | Day14 |
+| [01](01-变量与类型.md) ✅ | 变量、类型、`print` / `input` / `type` / `int` | [Day02](https://github.com/jackfrued/Python-100-Days/blob/master/Day01-20/02.第一个Python程序.md) · [Day03](https://github.com/jackfrued/Python-100-Days/blob/master/Day01-20/03.Python语言中的变量.md) · [Day04](https://github.com/jackfrued/Python-100-Days/blob/master/Day01-20/04.Python语言中的运算符.md) |
+| [02](02-分支.md) ✅ | 分支 `if` | [Day05](https://github.com/jackfrued/Python-100-Days/blob/master/Day01-20/05.分支结构.md) |
+| [03](03-循环.md) ✅ | 循环 `for` / `while` | [Day06](https://github.com/jackfrued/Python-100-Days/blob/master/Day01-20/06.循环结构.md) |
+| [04](04-列表.md) ✅ | 列表 | [Day08](https://github.com/jackfrued/Python-100-Days/blob/master/Day01-20/08.常用数据结构之列表-1.md) |
+| [05](05-字符串.md) ✅ | 字符串 | [Day11](https://github.com/jackfrued/Python-100-Days/blob/master/Day01-20/11.常用数据结构之字符串.md) |
+| [06](06-字典.md) ✅ | 字典 | [Day13](https://github.com/jackfrued/Python-100-Days/blob/master/Day01-20/13.常用数据结构之字典.md) |
+| [07](07-函数.md) ✅ | 函数 | [Day14](https://github.com/jackfrued/Python-100-Days/blob/master/Day01-20/14.函数和模块.md) |
 
-> 7 课已全部写完。**面向对象（Day18–20）先不碰**——脚本里几乎用不到。
+> 7 课已全部写完，共约 2.6 万字。**面向对象（Day18–20）先不碰**——脚本里几乎用不到。
