@@ -799,3 +799,24 @@ BMI计算器
 
 # # 通过控制台输出表格
 # console.print(table)
+
+
+
+# a = float(input("请输入一个数："))
+# b = float(input("在输入一个数："))
+
+# print(f"和：{a + b}")
+# print(f"差：{a - b}")
+# print(f"积：{a * b}")
+# print(f"商：{a / b:.2f}")
+
+
+
+
+
+number = int(input("请输入秒数："))
+nbr = number
+h = nbr // 3600
+m = nbr % 3600 // 60
+s = nbr % 60
+print(f"{h}时{m}分{s}秒")
