@@ -814,9 +814,51 @@ BMI计算器
 
 
 
-number = int(input("请输入秒数："))
-nbr = number
-h = nbr // 3600
-m = nbr % 3600 // 60
-s = nbr % 60
-print(f"{h}时{m}分{s}秒")
+# number = int(input("请输入秒数："))
+# nbr = number
+# h = nbr // 3600
+# m = nbr % 3600 // 60
+# s = nbr % 60
+# print(f"{h}时{m}分{s}秒")
+
+
+# while True:
+#     try:
+#         year = int(input("请输入年份："))
+#         year = int(year)
+#         break
+#     except ValueError:
+#         print("请输入整数！")
+#         continue
+# y = year
+# if (y % 4 == 0 and y % 100 != 0) or (y % 400 == 0):
+#     print("是闰年")
+# else:
+#     print("不是闰年")
+    
+# while True:
+#     try:
+#         a = int(input("请输入第一个数："))
+#         b = int(input("请输入第二个数："))
+#         c = int(input("请输入第三个数："))
+#         break
+#     except ValueError:
+#         print("请输入数字！")
+#         continue
+# if b <= c and b <= c :
+#     print(f"{c}最大")
+# elif c <= a and b <= a:
+#     print(f"{a}最大")
+# else:
+#     print(f"{b}最大")
+
+a = float(input("a："))
+b = float(input("b："))
+c = float(input("c："))
+
+big = a
+if b > big:
+    big = b
+if c > big:
+    big = c
+print(f"最大是 {big}")
