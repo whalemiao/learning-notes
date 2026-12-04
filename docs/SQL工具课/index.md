@@ -17,6 +17,56 @@
 | `gallery` | 相册条目 | `id` `image_id` `title` `sort` |
 | `visits` | 访问统计 | 见 schema |
 
+## 先搞清楚：SQL 到底在哪打？
+
+SQL **本身不是能双击运行的软件**，它是一门"跟数据库说话"的语言。要跑 SQL，你需要一个**客户端**，连上一个**数据库**。
+
+好消息：SQLite 的"数据库"就是**一个文件**（`.db`），不需要装服务、不需要账号密码。
+
+下面三种方式，任选一种：
+
+### 方式 A：用 Python（你已经会了，零安装）
+
+```python
+import sqlite3
+conn = sqlite3.connect("练习库.db")
+for row in conn.execute("SELECT * FROM messages LIMIT 5"):
+    print(row)
+```
+
+### 方式 B：用我给你写的交互工具（最像"写一行看一行"）
+
+```bash
+cd learning-notes/practice/sql
+python 跑SQL.py
+```
+
+然后粘 SQL 回车：
+
+```
+SQL> SELECT name, COUNT(*) AS 条数 FROM messages GROUP BY name ORDER BY 2 DESC;
+```
+
+### 方式 C：图形界面（点开就有表格）
+
+装 [DB Browser for SQLite](https://sqlitebrowser.org/)（免费、绿色），
+打开 `practice/sql/练习库.db` → 切到「执行 SQL」标签 → 粘 SQL → 按 `F5`（或 Ctrl+Enter）。
+
+---
+
+## 练习库已经给你建好了
+
+```
+learning-notes/practice/sql/
+├── 生成练习库.py      # 重新生成（--reset 清空重造）
+├── 跑SQL.py           # 交互式客户端
+└── 练习库.db          # 40 条留言 + 5 张图 + 4 条相册
+```
+
+里面的表和博客一致：`messages` / `images` / `gallery`。
+
+## 怎么跑（对着真实博客库）
+
 ## 怎么跑
 
 ```bash
