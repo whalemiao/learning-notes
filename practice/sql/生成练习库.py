@@ -108,6 +108,12 @@ def main():
             (i, f"作品 {i}", "随手拍的" if i % 2 else None, (5 - i) * 10),
         )
 
+    # 故意造一条"孤儿记录"：image_id 指向不存在的图片，用来练 LEFT JOIN 排查
+    conn.execute(
+        """UPDATE messages SET image_id = 99
+           WHERE id = (SELECT id FROM messages WHERE image_id IS NULL ORDER BY id LIMIT 1)"""
+    )
+
     conn.commit()
 
     # 打一份摘要出来

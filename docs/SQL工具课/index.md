@@ -95,6 +95,7 @@ npx wrangler d1 execute profile-db --remote --command "SELECT COUNT(*) FROM mess
 | [06](06-表结构.md) | `CREATE TABLE` / `NULL` / 索引 | 加字段、理解约束 |
 | [07](07-多表.md) | `JOIN` | 两张表拼起来 |
 | [08](08-注入与防御.md) | 附录 · SQL 注入 | 一眼看出哪行代码会出事（含本机演示脚本） |
+| [练习题](练习题.md) | **20 题** | 分三档，每题带预期结果，可以自检 |
 
 ## 三条铁律
 
