@@ -852,13 +852,115 @@ BMI计算器
 # else:
 #     print(f"{b}最大")
 
-a = float(input("a："))
-b = float(input("b："))
-c = float(input("c："))
+# a = float(input("a："))
+# b = float(input("b："))
+# c = float(input("c："))
 
-big = a
-if b > big:
-    big = b
-if c > big:
-    big = c
-print(f"最大是 {big}")
+# big = a
+# if b > big:
+#     big = b
+# if c > big:
+#     big = c
+# print(f"最大是 {big}")
+
+
+# while True:
+#     try:
+#         score = float(input("请输入成绩："))
+#     except ValueError:
+#         print("请输入数字！")
+#         continue
+#     if score < 0 or score > 100:
+#         print("分数不合法！请输入0~100的数字！")
+#         continue
+#     break
+# if 90 <= score <= 100:
+#     print("优秀")
+# elif score >= 80:
+#     print("良好")
+# elif score >= 60:
+#     print("及格")
+# else:
+#     print("不及格")
+
+
+# while True:
+#     try:
+#         max_score = int(input("请输入分值(100或150)："))    
+#     except ValueError:
+#         print("请输入100或150！")
+#         continue
+#     if max_score not in (100, 150):
+#         print("分值不合法！请输入100或150的数字！")
+#         continue
+#     break
+
+# if max_score == 100:
+#     while True:
+#         try:
+#             score = float(input("请输入成绩："))
+#         except ValueError:
+#             print("请输入数字！")
+#             continue
+#         if score < 0 or score > 100:
+#             print("分数不合法！请输入0~100的数字！")
+#             continue
+#         break
+
+# if max_score == 150:
+#     while True:
+#         try:
+#             score = float(input("请输入成绩："))
+#         except ValueError:
+#             print("请输入数字！")
+#             continue
+#         if score < 0 or score > 150:
+#             print("分数不合法！请输入0~150的数字！")
+#             continue
+#         score = score /1.5
+#         break
+    
+# if 90 <= score <= 100:
+#     print("优秀")
+# elif score >= 80:
+#     print("良好")
+# elif score >= 60:
+#     print("及格")
+# else:
+#     print("不及格")
+
+subject = input("请输入你的科目：")
+while True:
+    try:
+        max_score = int(input("请输入分值："))    
+    except ValueError:
+        print("请输入整数分值！")
+        continue
+    if max_score <= 0:
+        print("分值不能为0或负数")
+        continue
+    break
+
+while True:
+    try:
+        score_i = float(input("请输入成绩："))
+    except ValueError:
+        print("请输入数字！")
+        continue
+    if score_i < 0 or score_i > max_score:
+        print(f"分数不合法！请输入0~{max_score}的数字！")
+        continue
+    score = score_i * 100 / max_score
+    break
+print("-" * 15)
+print(f"你的科目为：{subject}")
+print(f"你的分数为：{score_i}")
+if 90 <= score <= 100:
+    print("优秀")
+elif score >= 80:
+    print("良好")
+elif score >= 60:
+    print("及格")
+else:
+    print("不及格")
+print("-" * 15)
