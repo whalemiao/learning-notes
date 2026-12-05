@@ -929,38 +929,90 @@ BMI计算器
 # else:
 #     print("不及格")
 
-subject = input("请输入你的科目：")
-while True:
-    try:
-        max_score = int(input("请输入分值："))    
-    except ValueError:
-        print("请输入整数分值！")
-        continue
-    if max_score <= 0:
-        print("分值不能为0或负数")
-        continue
-    break
+# subject = input("请输入你的科目：")
+# while True:
+#     try:
+#         max_score = int(input("请输入分值："))    
+#     except ValueError:
+#         print("请输入整数分值！")
+#         continue
+#     if max_score <= 0:
+#         print("分值不能为0或负数")
+#         continue
+#     break
 
-while True:
-    try:
-        score_i = float(input("请输入成绩："))
-    except ValueError:
-        print("请输入数字！")
-        continue
-    if score_i < 0 or score_i > max_score:
-        print(f"分数不合法！请输入0~{max_score}的数字！")
-        continue
-    score = score_i * 100 / max_score
-    break
-print("-" * 15)
-print(f"你的科目为：{subject}")
-print(f"你的分数为：{score_i}")
-if 90 <= score <= 100:
-    print("优秀")
-elif score >= 80:
-    print("良好")
-elif score >= 60:
-    print("及格")
-else:
-    print("不及格")
-print("-" * 15)
+# while True:
+#     try:
+#         score_i = float(input("请输入成绩："))
+#     except ValueError:
+#         print("请输入数字！")
+#         continue
+#     if score_i < 0 or score_i > max_score:
+#         print(f"分数不合法！请输入0~{max_score}的数字！")
+#         continue
+#     score = score_i * 100 / max_score
+#     break
+# print("-" * 15)
+# print(f"你的科目为：{subject}")
+# print(f"你的分数为：{score_i}")
+# if 90 <= score <= 100:
+#     print("优秀")
+# elif score >= 80:
+#     print("良好")
+# elif score >= 60:
+#     print("及格")
+# else:
+#     print("不及格")
+# print("-" * 15)
+
+# for i in range(3):
+#     print(i, end=" ")
+
+# for i in range(1, 101):
+#     if i % 3 == 0 and i % 5 != 0:
+#         print(i)
+
+# total = 0
+# fact = 1
+# for i in range(1, 11):
+#     fact *= i
+#     total += fact
+# print(total)
+
+# import random
+# n = random.randint(1, 100)
+# times = 0
+# illegal = 0
+# while True:
+#     try:
+#         nub = int(input("请输入1~100之间的整数："))   # nub = number
+#         times += 1
+#     except ValueError:
+#         print("请输入整数！")
+#         illegal += 1
+#         times += 1
+#         continue
+#     if nub <= 0 or nub > 100:
+#         print("数字不合法！请输入1~100的整数！")
+#         illegal += 1
+#         continue
+#     elif nub < n:
+#         print("小了")
+#         continue
+#     elif nub > n:
+#         print("大了")
+#         continue
+#     else:
+#         print("-" * 15)
+#         print("YOU WIN")
+#     break
+# print(f"你猜了 {times} 次")
+# print(f"其中非法输入 {illegal} 次")
+# print(f"本轮数字 {n}")
+# print("-" * 15)    
+
+text = input("请输入字符：")
+count = {}
+for ch in text:
+    count[ch] = count.get(ch, 0) + 1
+print(f"你的输入为:‘{text}’", count)
